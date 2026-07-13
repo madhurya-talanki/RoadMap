@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Road Map | Learn with direction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="hero"><div class="eyebrow"><span></span> LEARNING, PLANNED</div><h1>Turn curiosity into<br><em>a clear path.</em></h1><p>Choose a subject and your pace. Road Map shapes a focused learning plan, then points you to free YouTube lessons to begin today.</p></section>
+    <section class="planner" aria-labelledby="planner-title">
+      <div class="planner-heading"><span class="step">01</span><h2 id="planner-title">Build your road map</h2></div>
+      <label for="course">What do you want to learn?</label><div class="input-wrap"><input id="course" type="text" placeholder="e.g. Agentic AI, Python, UI/UX Design" autocomplete="off"><span>⌕</span></div>
+      <p class="suggestions">Try: <button data-course="Agentic AI">Agentic AI</button><button data-course="Python">Python</button><button data-course="Data Science">Data Science</button><button data-course="Web Development">Web Development</button></p>
+      <div class="timeline-row"><div><label>How much time do you have?</label><p>Select your target duration</p></div><div class="duration" id="duration" role="radiogroup"><button class="active" data-months="1">1 month</button><button data-months="2">2 months</button><button data-months="3">3 months</button><button data-months="4">4 months</button><button data-months="5">5 months</button><button data-months="6">6 months</button></div></div>
+      <button class="build" id="build">Create my roadmap <span>→</span></button>
+    </section>
+    <section id="results" class="results hidden" aria-live="polite">
+      <div class="result-intro"><div><span class="step">02</span><h2><span id="course-title">Your</span> road map</h2><p id="summary"></p></div><button class="restart" id="restart">← Start over</button></div><div class="progress"><div id="progress-fill"></div></div><div class="roadmap" id="roadmap"></div>
+      <section class="videos"><div class="video-heading"><div class="eyebrow"><span></span> FREE RESOURCES</div><h2>Start learning on YouTube</h2><p>Useful YouTube search links for free lessons on your topic.</p></div><div class="video-grid" id="video-grid"></div></section>
+    </section>
+  </main><footer>ROAD MAP <span>•</span> A thoughtful plan for every learner</footer><script src="app.js"></script>
+</body>
+</html>
